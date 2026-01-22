@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Mon portfolio</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet">
+    <link rel="stylesheet" href="./styles/style.css"/>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg"/>
+  </head>
+  <body>
+    <header>
+        <div class="boxed">
+            <div class="flex space-between align-center">
+                <a href="" class="header-logo align-center">
+                    <img src="IMG/icone-portfolio.png" alt="">
+                </a>
+            <div>
+                <ul class="header-menu">
+                    <li>
+                        <a href="">Accueil</a>
+                    </li>
+                    <li>
+                        <a href="#a-propos">À propos</a>
+                    </li>
+                    <li>
+                        <a href="#competences">Mes compétences</a>
+                    </li>
+                    <li>
+                        <a href="#realisations">Mes réalisations</a>
+                    </li>
+                    <li>
+                        <a href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    <div class="slider">
+      <img src="./IMG/slider.png" class="slider-background" alt="" />
+      <div class="slider-content">
+        <h1>David Eon</h1>
+        <p>Je suis développeur en apprentissage</p>
+      </div>
+    </div>
+    <div class="section" id="a-propos">
+      <div class="boxed">
+        <div class="flex">
+          <div class="w40">
+            <h2>À propos de moi</h2>
+          </div>
+          <div class="w60">
+            <p>
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Velit
+              doloremque sit voluptatem id magnam modi provident veritatis.
+              Reiciendis veniam quidem totam ipsam repudiandae officiis
+              voluptatibus porro? Architecto mollitia dicta incidunt?
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section dark" id="competences">
+      <div class="boxed text-center">
+        <h2>Mes compétences</h2>
+        <div class="flex gap20">
+          <div class="w33 skill">
+            <img src="IMG/html-removebg.png" alt=""/>
+            <h3>HTML</h3>
+          </div>
+          <div class="w33 skill">
+            <img src="IMG/css-removebg.png" alt=""/>
+            <h3>CSS</h3>
+          </div>
+          <div class="w33 skill">
+            <img src="IMG/JS-removebg.png" alt=""/>
+            <h3>Javascript</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section" id="realisations">
+      <div class="boxed text-center">
+        <h2>Mes réalisations</h2>
+        <div class="flex gap20 space-between">
+          <div class="w33 realisation">
+            <a href="">
+              <img src="IMG/real.jpg" alt=""/>
+              <h3>Site de catch</h3>
+            </a>
+          </div>
+
+          <div class="w33 realisation">
+            <a href="">
+              <img src="IMG/real.jpg" alt=""/>
+              <h3>Site de cuisine</h3>
+            </a>
+          </div>
+
+          <div class="w33 realisation">
+            <a href="">
+              <img src="IMG/real.jpg" alt=""/>
+              <h3>Site de news</h3>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section dark" id="contact">
+      <div class="boxed text-center">
+        <h2>Contactez moi</h2>
+        <div class="flex gap20 space-between">
+            <div class="w33 contact">
+                <span class="material-icons icon">mail</span>
+                <span class="label">E-mail</span>
+                <span class="value">david.eon@hotmail.fr</span>
+            </div>
+
+            <div class="w33 contact">
+                <span class="material-icons icon">phone_in_talk</span>
+                <span class="label">telephone</span>
+                <span class="value">06 68 68 34 07</span>
+            </div>
+
+            <div class="w33 contact">
+                <span class="material-icons icon">recommend</span>
+                <span class="label">linkedin</span>
+                <span class="value">David Eon</span>
+            </div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="./JS/app.js"></script>
+</html>
